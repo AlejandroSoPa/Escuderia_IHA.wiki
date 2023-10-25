@@ -6,13 +6,13 @@ Welcome to the Escuderia_IHA wiki!
 # Wireframes
 1. Inicio
 
-2.
+2. Game
 
-3.
+3. Win
 
-4.
+4. Lose
 
-5.
+5. Ranking
 
 # Paleta de colores
 ![Paleta_5colores](https://github.com/AlejandroSoPa/Escuderia_IHA/assets/95918617/f6e9de1e-dcfb-4556-9895-e095eee67e96)
