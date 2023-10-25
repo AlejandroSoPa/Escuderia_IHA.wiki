@@ -4,7 +4,7 @@ Welcome to the Escuderia_IHA wiki!
 ![image](https://github.com/AlejandroSoPa/Escuderia_IHA/assets/95918617/928139f0-745c-49bb-bce1-52d8b0defd05)
 
 # Wireframes
-1. Inicio
+1. Index
 
 2. Game
 
