@@ -1,7 +1,7 @@
 Welcome to the Escuderia_IHA wiki!
 
 # Diagrama de Flujo
-![image](https://github.com/AlejandroSoPa/Escuderia_IHA/assets/95918617/928139f0-745c-49bb-bce1-52d8b0defd05)
+![Captura de pantalla de 2023-10-25 21-00-05](https://github.com/AlejandroSoPa/Escuderia_IHA/assets/95918617/e51b5530-ee65-4b6a-851c-1197f61857f1)
 
 # Wireframes
 1. ## Index
