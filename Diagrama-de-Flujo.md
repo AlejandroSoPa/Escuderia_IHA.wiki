@@ -1,3 +1,4 @@
 
 
-![Diagrama_de_flujo_Escuderia_IHA (1)](https://github.com/AlejandroSoPa/Escuderia_IHA/assets/95918617/95e698d0-3add-4b79-90b9-b7603c6f2dce)
+
+![Captura de pantalla 2023-10-25 130016](https://github.com/AlejandroSoPa/Escuderia_IHA/assets/95918617/c2cfd3ae-2964-4602-87f0-0cfe22884577)
