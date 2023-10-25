@@ -14,7 +14,7 @@ Welcome to the Escuderia_IHA wiki!
 ![Captura de pantalla 2023-10-25 131029](https://github.com/AlejandroSoPa/Escuderia_IHA/assets/95918617/1e856302-661b-41d8-8ecc-532f381a3e6f)
 
 4. ## Lose
-![Captura de pantalla 2023-10-25 131057](https://github.com/AlejandroSoPa/Escuderia_IHA/assets/95918617/48f6c015-28f9-4af1-b0b6-eaeb82c55f42)
+![Captura de pantalla de 2023-10-25 20-57-48](https://github.com/AlejandroSoPa/Escuderia_IHA/assets/95918617/73f692f5-5527-4a75-a689-5ae6d2e6bc76)
 
 5. ## Ranking
 ![Captura de pantalla 2023-10-25 131125](https://github.com/AlejandroSoPa/Escuderia_IHA/assets/95918617/dfba1214-fa0c-4673-b9ad-1160c1988b3a)
