@@ -31,6 +31,7 @@ Para el algoritmo de puntuacion se tiendra en cuenta 3 cosas:
 1. Has contestado las 18 preguntas correctamente.
 2. La diferencia en milisegundos entre el tiempo cuando acabas y cuando has iniciado. (simbolizado en las formulas con D)
 3. Intervalos de tiempo para calcular la puntacion.
+
 Si terminas antes de que pase 1 minuto la formula de puntuacion sera: (12000 - D)* 2 + 18. 
 Si terminas entre 1 y 2 minutos la formula de puntuacion sera: 12000 - (D/2) + 18.
 Si terminas entre 2 y 3 minutos la formula de puntuacion sera: (12000 - D) + 18.
