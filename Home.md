@@ -21,3 +21,6 @@ Welcome to the Escuderia_IHA wiki!
 
 # Paleta de colores
 ![Paleta_5colores](https://github.com/AlejandroSoPa/Escuderia_IHA/assets/95918617/f6e9de1e-dcfb-4556-9895-e095eee67e96)
+
+# Comodín del público
+Cuando se hace clic en el comodín, la pantalla principal se bloqueará y aparecerá un 'pop-up' informativo que notificará al usuario que el público está votando. Esto irá acompañado de una animación de carga y una música apropiada. Después de 15 segundos (cuando termine la música), el estado de carga se ocultará y el usuario podrá ver una representación gráfica de la simulación de la votación del público. Hemos elegido un período de 15 segundos para no prolongar demasiado la espera del usuario.
