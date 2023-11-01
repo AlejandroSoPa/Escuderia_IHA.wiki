@@ -24,3 +24,5 @@ Welcome to the Escuderia_IHA wiki!
 
 # Comodín del público
 Cuando se hace clic en el comodín, la pantalla principal se bloqueará y aparecerá un 'pop-up' informativo que notificará al usuario que el público está votando. Esto irá acompañado de una animación de carga y una música apropiada. Después de 15 segundos (cuando termine la música), el estado de carga se ocultará y el usuario podrá ver una representación gráfica de la simulación de la votación del público. Hemos elegido un período de 15 segundos para no prolongar demasiado la espera del usuario.
+![comodinPublico](https://github.com/AlejandroSoPa/Escuderia_IHA/assets/118919780/35ef130b-6a94-4975-8fa7-cef1cc00f486)
+
