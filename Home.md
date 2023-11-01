@@ -26,3 +26,13 @@ Welcome to the Escuderia_IHA wiki!
 Cuando se hace clic en el comodín, la pantalla principal se bloqueará y aparecerá un 'pop-up' informativo que notificará al usuario que el público está votando. Esto irá acompañado de una animación de carga y una música apropiada. Después de 15 segundos (cuando termine la música), el estado de carga se ocultará y el usuario podrá ver una representación gráfica de la simulación de la votación del público. Hemos elegido un período de 15 segundos para no prolongar demasiado la espera del usuario.
 ![comodinPublico](https://github.com/AlejandroSoPa/Escuderia_IHA/assets/118919780/35ef130b-6a94-4975-8fa7-cef1cc00f486)
 
+# Algoritmo de puntuacion
+Para el algoritmo de puntuacion se tiendra en cuenta 3 cosas:
+1. Has contestado las 18 preguntas correctamente.
+2. La diferencia en milisegundos entre el tiempo cuando acabas y cuando has iniciado. (simbolizado en las formulas con D)
+3. Intervalos de tiempo para calcular la puntacion.
+Si terminas antes de que pase 1 minuto la formula de puntuacion sera: (12000 - D)* 2 + 18. 
+Si terminas entre 1 y 2 minutos la formula de puntuacion sera: 12000 - (D/2) + 18.
+Si terminas entre 2 y 3 minutos la formula de puntuacion sera: (12000 - D) + 18.
+Si terminas es mayor a 3 la formula de puntuacion sera: 18. (no tendra bono de rapidez)
+
