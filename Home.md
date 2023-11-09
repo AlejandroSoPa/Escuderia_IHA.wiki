@@ -3,21 +3,27 @@ Welcome to the Escuderia_IHA wiki!
 # Diagrama de Flujo
 ![Captura de pantalla de 2023-10-25 21-00-05](https://github.com/AlejandroSoPa/Escuderia_IHA/assets/95918617/e51b5530-ee65-4b6a-851c-1197f61857f1)
 
-# Wireframes
+# Wireframes Web
 1. ## Index
-![Captura de pantalla 2023-10-25 130904](https://github.com/AlejandroSoPa/Escuderia_IHA/assets/95918617/6332db9e-3421-4294-b8d1-892a0eac5bb6)
+![image](https://github.com/AlejandroSoPa/Escuderia_IHA/assets/95918617/65cb1882-6b31-472f-aa00-62d7a1a70a64)
 
 2. ## Game
-![Captura de pantalla 2023-10-25 130948](https://github.com/AlejandroSoPa/Escuderia_IHA/assets/95918617/12095365-ee1d-4514-9171-4221cfc9d78d)
+![image](https://github.com/AlejandroSoPa/Escuderia_IHA/assets/95918617/abbdca59-e219-4696-8dd2-46ca78388257)
 
 3. ## Win
-![Captura de pantalla 2023-10-25 131029](https://github.com/AlejandroSoPa/Escuderia_IHA/assets/95918617/1e856302-661b-41d8-8ecc-532f381a3e6f)
+![image](https://github.com/AlejandroSoPa/Escuderia_IHA/assets/95918617/957af7ac-ba04-4ff8-8cc6-3c6f0d2610c5)
 
 4. ## Lose
-![Captura de pantalla de 2023-10-25 20-57-48](https://github.com/AlejandroSoPa/Escuderia_IHA/assets/95918617/73f692f5-5527-4a75-a689-5ae6d2e6bc76)
+![image](https://github.com/AlejandroSoPa/Escuderia_IHA/assets/95918617/724f699d-cd1b-4bff-a47d-fde0eff3dc0d)
 
 5. ## Ranking
-![Captura de pantalla 2023-10-25 131125](https://github.com/AlejandroSoPa/Escuderia_IHA/assets/95918617/dfba1214-fa0c-4673-b9ad-1160c1988b3a)
+![image](https://github.com/AlejandroSoPa/Escuderia_IHA/assets/95918617/62a55a2b-8153-4df8-8fb1-15cfb3907edf)
+
+6. ## Login
+![image](https://github.com/AlejandroSoPa/Escuderia_IHA/assets/95918617/3b07125b-dc7b-4dc5-972a-4f8c77f5c88f)
+
+7. ## Crear pregunta
+![image](https://github.com/AlejandroSoPa/Escuderia_IHA/assets/95918617/d9b96c77-b597-4325-bb10-3cc0553b1201)
 
 # Paleta de colores
 ![Paleta_5colores](https://github.com/AlejandroSoPa/Escuderia_IHA/assets/95918617/f6e9de1e-dcfb-4556-9895-e095eee67e96)
@@ -40,4 +46,19 @@ Si terminas entre 2 y 3 minutos la formula de puntuacion sera: (12000 - D) + 18.
 
 Si terminas es mayor a 3 la formula de puntuacion sera: 18. (no tendra bono de rapidez)
 
+# Wireframes Responsive
+1. ## Index
+![image](https://github.com/AlejandroSoPa/Escuderia_IHA/assets/95918617/4b9f5f90-b0a7-40c7-b089-8d259cd260d4)
+
+2. ## Game
+![image](https://github.com/AlejandroSoPa/Escuderia_IHA/assets/95918617/089c3ef1-f355-4c1f-9a4b-941005656aca)
+
+3. ## Win
+![image](https://github.com/AlejandroSoPa/Escuderia_IHA/assets/95918617/83240522-9914-45d6-9c4a-24a128a255cd)
+
+4. ## Lose
+![image](https://github.com/AlejandroSoPa/Escuderia_IHA/assets/95918617/9bc2bb0a-75e7-4b36-ac50-1ad347d659d5)
+
+5. ## Ranking
+![image](https://github.com/AlejandroSoPa/Escuderia_IHA/assets/95918617/f31ccbf8-6000-4d66-ba3c-77e439d3122d)
 
